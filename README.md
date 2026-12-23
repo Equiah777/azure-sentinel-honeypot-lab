@@ -52,7 +52,7 @@ WindowsEvents
 
 ## Attack Map and Results
 
-![Microsoft Sentinel Attack Map](attack-map.webp)
+attack-map.webp.png 
 
 The attack map displayed failed authentication activity
 from geographically distributed source IP addresses.
