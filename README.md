@@ -52,7 +52,7 @@ WindowsEvents
 
 ## Attack Map and Results
 
-attack-map.webp.png 
+[attack-map.webp.png ](https://github.com/Equiah777/azure-sentinel-honeypot-lab/blob/main/attack-map.webp.png)
 
 The attack map displayed failed authentication activity
 from geographically distributed source IP addresses.
